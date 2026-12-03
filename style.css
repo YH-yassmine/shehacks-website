@@ -8,3 +8,42 @@ body {
   margin: 0;
   
 }
+.navbar {
+  display: flex;
+  justify-content: space-between ;
+  align-items: center;
+  max-width: 900px ;
+  margin: 20px auto ;
+  padding : 12px 28px ;
+
+  background:rgba(255,255,255,0.35);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-radius: 50px;
+  border: 1px solid rgba(255,255,255,0.5);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+.navbar .logo {
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.navbar ul {
+  list-style: none; /* Enlève les points de liste */
+  display: flex;    /* Met les liens sur une seule ligne */
+  gap: 24px;        /* Espace entre les liens */
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  text-decoration: none; /* Enlève le soulignement bleu */
+  color: #1e293b;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navbar a:hover {
+  color: #7c3aed; /* Couleur au survol */
+}
