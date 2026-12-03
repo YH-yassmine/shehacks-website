@@ -1,0 +1,10 @@
+body {
+  background-image: url("https://i.pinimg.com/736x/2b/a3/4a/2ba34a98365369246146e0acbbcb4d30.jpg");
+  background-repeat: no-repeat; 
+  background-size: cover;       
+  background-position: center;  
+  background-attachment: fixed;
+  min-height: 100vh;           
+  margin: 0;
+  
+}
